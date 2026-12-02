@@ -3885,16 +3885,30 @@
  ],
  "tsuga-canadensis-jeddeloh": [
   {
-   "file": "Tsuga canadensis morton.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_morton.jpg",
-   "author": "Bruce Marlin",
+   "file": "Tsuga canadensis 'Jeddeloh' shrub.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_%27Jeddeloh%27_shrub.jpg",
+   "author": "Gmihail at Serbian Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "ext": "jpg"
+  },
+  {
+   "file": "Tsuga canadensis 'Jeddeloh'.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_%27Jeddeloh%27.JPG",
+   "author": "Yera",
    "license": "CC BY-SA 3.0",
    "ext": "jpg"
   },
   {
-   "file": "(ms) Tsuga canadensis 2.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:(ms)_Tsuga_canadensis_2.jpg",
-   "author": "Hladac",
+   "file": "Tsuga canadensis Jeddeloh 1zz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_Jeddeloh_1zz.jpg",
+   "author": "Photo by David J. Stang",
+   "license": "CC BY-SA 4.0",
+   "ext": "jpg"
+  },
+  {
+   "file": "Tsuga canadensis Jeddeloh 2zz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_Jeddeloh_2zz.jpg",
+   "author": "Photo by David J. Stang",
    "license": "CC BY-SA 4.0",
    "ext": "jpg"
   },
@@ -3903,20 +3917,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_cone_100_0015.JPG",
    "author": "Hmbascom",
    "license": "CC BY 3.0",
-   "ext": "jpg"
-  },
-  {
-   "file": "Canadian Hemlock Tsuga canadensis Bark Horizontal.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Canadian_Hemlock_Tsuga_canadensis_Bark_Horizontal.jpg",
-   "author": "Photo by and (c)2016 Derek Ramsey (Ram-Man)",
-   "license": "CC BY-SA 4.0",
-   "ext": "jpg"
-  },
-  {
-   "file": "(ms) Tsuga canadensis 11.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:(ms)_Tsuga_canadensis_11.jpg",
-   "author": "Hladac",
-   "license": "CC BY-SA 4.0",
    "ext": "jpg"
   }
  ],
